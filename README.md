@@ -1,92 +1,56 @@
-# Hi, I'm Gunjan Soni 👋
+# Hi, I'm Gunjan Soni
 
-### Senior iOS Developer | AI-Assisted Product Developer
+**Software Engineer | Mobile, Full Stack & AI Integration**
 
-🚀 6 years of professional software development experience  
-📱 Specialized in native iOS application development  
-🤖 Passionate about Generative AI and AI-powered solutions  
-📍 Ahmedabad, Gujarat, India  
-💼 Open to new job opportunities | Immediate Joiner
+Ahmedabad, Gujarat, India | Immediate Joiner | Open to Relocation
 
----
+## About Me
 
-## 👨‍💻 About Me
+I'm a software engineer with over 6 years of experience in software development, application design, API integration and real-time systems. I've delivered 10+ production applications and worked across development, testing, release management and production support.
 
-I am a Senior iOS Developer with 6 years of experience in building scalable, reliable, and user-friendly mobile applications using Swift, SwiftUI, and UIKit.
+My professional background is in mobile application development. I've also built full-stack personal projects using React Native, Node.js and PostgreSQL, including backend development and server deployment. I work with AI integration, AI-assisted development and workflow automation.
 
-I have hands-on experience in mobile application architecture, real-time communication, payment gateway integration, Generative AI integration, and end-to-end application development.
+## Technical Skills
 
-I also leverage AI-assisted development tools to build mobile applications, websites, backend services, and intelligent software solutions from idea to deployment.
+- **Languages:** Swift, TypeScript, JavaScript, Dart, Java, Objective-C (basic)
+- **Application development:** SwiftUI, UIKit, React Native, Expo, Flutter, Combine, Swift Concurrency
+- **Software design:** MVVM, Clean Architecture, OOP, SOLID, design patterns, dependency injection
+- **Backend and data:** Node.js, PostgreSQL, REST APIs, GraphQL, WebSockets, Socket.IO, Firebase, SQLite, Realm, Core Data, Appwrite
+- **AI integration:** Google Gemini API, Vertex AI, Google Cloud Text-to-Speech (Chirp 3 HD)
+- **AI-assisted development:** Claude Code, Cursor, Codex, AI agents, automated testing and manual code review
+- **Testing and delivery:** XCTest, Playwright, Git, GitHub, Crashlytics, Instruments, TestFlight, App Store Connect, VPS deployment, CI/CD fundamentals
+- **Integrations:** OAuth 2.0, JWT, Stripe, StoreKit, push notifications, Core Location, MapKit, NFC
 
----
+## Independent Projects
 
-## 🛠️ Technical Expertise
+| Project | What I worked on | Technologies |
+|---|---|---|
+| Trading Automation Platform | Broker API integration, order reconciliation, recovery and backend deployment | React Native, Node.js, TypeScript, PostgreSQL |
+| JewelBoard (In Development) | Real-time gold and silver rates, web-based TV display, pairing and automatic reconnection | Flutter, Dart, WebSockets |
+| AI Story Narration App (In Development) | Story generation, voice narration and API reliability | Gemini, Vertex AI, Firebase, Chirp 3 HD |
+| Development Automation | Crashlytics log analysis, proposed fixes, pull requests for review and automated web tests | Claude Code, GitHub, Playwright |
+| Event Discovery Application | Event search, pagination, maps and application architecture | SwiftUI, MVVM, MapKit |
 
-### iOS Development
-- Swift | SwiftUI | UIKit | Objective-C
-- MVVM | MVC | Design Patterns
-- Swift Concurrency | Async/Await | Combine | GCD
-- Core Data | SQLite | Core Location | MapKit
+## Selected Professional Projects
 
-### API & Backend Integration
-- REST APIs | JSON | GraphQL
-- WebSockets | Firebase | Firestore
-- Push Notifications | Third-Party SDK Integration
-
-### Payment Integration
-- Stripe Payment Gateway
-- In-App Purchases | StoreKit
-
-### Generative AI & AI-Assisted Development
-- Google Gemini API
-- Generative AI Integration
-- AI-Powered Mobile Applications
-- Claude Code | Cursor | ChatGPT
-
-### Additional Development Skills
-- React Native | Expo
-- Node.js | PostgreSQL
-- Website Development
-- Application and Backend Deployment
-
-### Development Tools
-- Xcode | Git | GitHub
-- Postman | Jira | Instruments
-
----
-
-## 🚀 Project Experience
-
-| Project | Key Technologies |
+| Project | Technologies |
 |---|---|
-| Taxi Booking Application | Swift, MVVM, WebSocket, Core Location |
-| AI-Powered Classification App | Gemini API, Ray-Ban Meta Glasses, iOS |
-| Field Service Management App | Swift, REST APIs, Mobile Architecture |
-| Event Discovery Application | SwiftUI, MVVM, MapKit |
-| Trading Automation Platform | React Native, Node.js, PostgreSQL |
-| AI Story Narration App (In Development) | Gemini AI, Firebase, Google Cloud TTS |
+| YouDrive Ethiopia - Taxi Booking Platform | Swift, SwiftUI, WebSockets, Firebase, Core Location |
+| SortIQ - AI-Based Product Classification | Gemini API, Ray-Ban Meta smart-glasses capture, backend integration |
+| Site Audit - Inspection and Reporting | Appwrite, synchronization, StoreKit |
+| Field Service Management App | Swift, REST APIs, mobile architecture |
 
-> Some project repositories are private due to confidentiality and intellectual property requirements.
+Some project repositories are private due to confidentiality and intellectual property requirements.
 
----
+## Open to Opportunities
 
-## 🎯 Open to Opportunities
+- Software Development Engineer / Senior Software Engineer
+- Senior Mobile Software Engineer / Senior iOS Developer
+- AI Integration and AI-Assisted Product Development
 
-- Senior iOS Developer
-- Senior Mobile Software Engineer
-- Senior Software Engineer - iOS
-- AI-Powered Mobile Application Developer
-
-**Preferred Locations:** Ahmedabad, Gandhinagar, Pune, Bengaluru & Remote
-
+**Preferred locations:** Ahmedabad, Gandhinagar, Pune, Bengaluru and Remote India  
 **Availability:** Immediate Joiner
 
----
+## Connect
 
-## 🤝 Let's Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gunjan-soni-812a78111)
-
----
-
-⭐ Always learning, building, and exploring new technologies.
+[LinkedIn](https://www.linkedin.com/in/gunjan-soni-812a78111/)
